@@ -1,1 +1,3 @@
 User-agent: *
+Allow: /
+Sitemap: https://lu1sclap.sun5201593.workers.dev/sitemap.xml
